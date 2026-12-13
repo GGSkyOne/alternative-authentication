@@ -3,7 +3,7 @@
     "id": "alternative-auth",
     "version": "${version}",
     "name": "Alternative Authentication",
-    "description": "Use third-party authentication servers, like Ely.by, on your server without interfering with Mojang authentication",
+    "description": "Continue using third-party authentication servers, like Ely.by, on your server without interfering with Mojang authentication",
     "authors": ["GGSkyOne"],
     "contact": {
         "homepage": "https://modrinth.com/mod/alternative-authentication",
@@ -17,7 +17,8 @@
     },
     "mixins": ["alternative-auth.mixins.json"],
     "depends": {
-        "minecraft": [">=1.21.9", "<=1.21.11"],
+        "minecraft": [">=26.4"],
+        "java": ">=25",
         "fabric-api": "*"
     }
 }
