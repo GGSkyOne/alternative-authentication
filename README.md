@@ -1,5 +1,15 @@
-# Alternative Authentication
+# Alternative Authentication (Community Continuation)
 
+> [!IMPORTANT]
+> This is an **unofficial community continuation** of **Alternative Authentication**, originally created by **[GGSkyOne](https://modrinth.com/user/GGSkyOne)**.
+>
+> This project exists **to keep the mod alive, maintained, and updated** for the latest Minecraft versions (e.g., 26.3, 26.4, and beyond), as the original repository has seen limited recent activity.
+>
+> **This project will be archived or handed back immediately if the original author returns and wishes to resume official development.** All credit for the original concept, design, and code belongs to GGSkyOne. This continuation is distributed under the same **MIT License**.
+
+---
+
+## About This Mod
 Alternative Authentication is a server-side mod that allows multiple third-party or custom authentication servers to coexist alongside Mojang's. By default, two providers are configured: [Mojang](https://minecraft.wiki/w/Mojang_API) and [Ely.by](https://docs.ely.by/en/api.html). You can add, remove, or reorder them freely.
 
 **Requirements:**

@@ -3,6 +3,21 @@
 All notable changes to this project will be documented in this file.
 
 ---
+## [1.5.0] - 2026-12-12
+
+- Updated to support Minecraft 26.4.
+- Updated Java compilation target to Java 25.
+- Bumped to 1.5.0.
+
+---
+
+## [1.4.0] - 2026-10-01
+
+- Updated to support Minecraft 26.3.
+- Updated Java compilation target to Java 25.
+- Bumped to 1.4.0.
+
+---
 
 ## [1.3.0] - 2026-03-28
 
