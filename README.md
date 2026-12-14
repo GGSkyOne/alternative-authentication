@@ -106,11 +106,13 @@ The ordered list of authentication providers. Each entry supports the following 
 
 ### Q: Can't join the server, "Invalid signature for profile public key"
 
-A: Install [No Chat Reports](https://modrinth.com/mod/no-chat-reports) on your server. Installing it on the client is recommended but not required.
+A1:Install [No Chat Reports](https://modrinth.com/mod/no-chat-reports) on your server. Installing it on the client is recommended but not required.
+A2: Actually, you can use without NCR since version `1.5.3+26.4`, but it doesn't replicate or do the job of NCR.
 
 ### Q: Is Forge or NeoForge supported?
 
-A: NeoForge support is planned.
+~~A: NeoForge support is planned.~~
+A: Actually, Yes! There's a NeoForge version [here](https://github.com/benatkinson-dev/alternative-authentication-neoforge)
 
 ### Q: When will the mod be updated to the latest Minecraft version?
 
@@ -118,4 +120,5 @@ A: The mod targets the latest stable release and is updated as time allows. Snap
 
 ### Q: I found a bug, have a suggestion, or the mod isn't working correctly
 
-A: Feel free to [open an issue on GitHub](https://github.com/GGSkyOne/alternative-authentication/issues)!
+A1: Feel free to [open an issue on GitHub](https://github.com/GGSkyOne/alternative-authentication/issues)!
+A2: For versions 26.3 or 26.4, you can open an [issue here](https://github.com/Tarquitet/alternative-authentication/issues)
