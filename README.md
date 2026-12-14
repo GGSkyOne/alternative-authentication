@@ -59,6 +59,14 @@ When `true`, detailed logs are written to the console during authentication and 
 
 When `true`, stops the provider chain if a username is found on the current provider but authentication fails. Prevents username spoofing via fallback services, non-premium players with usernames unique to a fallback service are not affected. Disabled by default.
 
+### `disableChatValidation`
+
+When set to `true`, this feature allows players using third-party authentication (like Ely.by) to join and chat without needing the "No Chat Reports" mod installed.
+
+- **How it works**: It safely bypasses Mojang's strict chat signature validation that normally kicks these players with an "Invalid signature" error.
+- **Smart Compatibility**: If "No Chat Reports" *is* installed on the server, Alternative Authentication will automatically detect it and step aside, letting NCR handle the chat validation to prevent any conflicts or bugs.
+- **Note**: This option only prevents the profile key kick. It does not replace other security features of NCR (such as disabling chat reporting).
+
 ### `providers`
 
 The ordered list of authentication providers. Each entry supports the following fields:

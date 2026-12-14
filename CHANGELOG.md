@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 
 ---
+
+## [1.5.3] - 2026-12-14
+
+- Removed `Fabric-API` as dependecy (not using at all).
+- Added `disableChatValidation`: "No Chat Reports" is now completely optional. This prevents third-party auth users from being kicked due to invalid profile key signatures, allowing them to join and chat normally without extra mods (READ DESCRIPTION).
+- Bumped to 1.5.3.
+
+### Note:
+- Delete the config file when update or rename it.
+
+---
+
 ## [1.5.0] - 2026-12-12
 
 - Updated to support Minecraft 26.4.

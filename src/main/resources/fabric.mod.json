@@ -18,7 +18,6 @@
     "mixins": ["alternative-auth.mixins.json"],
     "depends": {
         "minecraft": [">=26.4"],
-        "java": ">=25",
-        "fabric-api": "*"
+        "java": ">=25"
     }
 }

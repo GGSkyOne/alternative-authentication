@@ -11,6 +11,8 @@ import com.mojang.authlib.properties.PropertyMap;
 import java.util.Locale;
 import java.util.Map;
 
+import net.fabricmc.loader.api.FabricLoader;
+
 public final class AlternativeAuthUtils {
     private AlternativeAuthUtils() {}
 
@@ -38,5 +40,9 @@ public final class AlternativeAuthUtils {
 
     public static String normalizeName(String name) {
         return name.toLowerCase(Locale.ROOT);
+    }
+
+    public static boolean isNoChatReportsLoaded() {
+        return FabricLoader.getInstance().isModLoaded("no-chat-reports");
     }
 }

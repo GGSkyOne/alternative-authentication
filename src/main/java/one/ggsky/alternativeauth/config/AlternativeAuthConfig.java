@@ -7,6 +7,7 @@ public class AlternativeAuthConfig {
     private Boolean debugMode = false;
     private Boolean preventFallbackIfPlayerExists = false;
     private List<AlternativeAuthProvider> providers = List.of();
+    private boolean disableChatValidation = false;
 
     public int getConfigVersion() {
         return configVersion != null ? configVersion : 0;
@@ -23,4 +24,6 @@ public class AlternativeAuthConfig {
     public List<AlternativeAuthProvider> getProviders() {
         return providers;
     }
+
+    public boolean isDisableChatValidation() { return disableChatValidation; }
 }
