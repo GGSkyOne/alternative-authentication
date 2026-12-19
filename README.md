@@ -1,5 +1,15 @@
-# Alternative Authentication
+# Alternative Authentication (Community Continuation)
 
+> [!IMPORTANT]
+> This is an **unofficial community continuation** of **Alternative Authentication**, originally created by **[GGSkyOne](https://modrinth.com/user/GGSkyOne)**.
+>
+> This project exists **to keep the mod alive, maintained, and updated** for the latest Minecraft versions (e.g., 26.3, 26.4, and beyond), as the original repository has seen limited recent activity.
+>
+> **This project will be archived or handed back immediately if the original author returns and wishes to resume official development.** All credit for the original concept, design, and code belongs to GGSkyOne. This continuation is distributed under the same **MIT License**.
+
+---
+
+## About This Mod
 Alternative Authentication is a server-side mod that allows multiple third-party or custom authentication servers to coexist alongside Mojang's. By default, two providers are configured: [Mojang](https://minecraft.wiki/w/Mojang_API) and [Ely.by](https://docs.ely.by/en/api.html). You can add, remove, or reorder them freely.
 
 **Requirements:**
@@ -49,6 +59,14 @@ When `true`, detailed logs are written to the console during authentication and 
 
 When `true`, stops the provider chain if a username is found on the current provider but authentication fails. Prevents username spoofing via fallback services, non-premium players with usernames unique to a fallback service are not affected. Disabled by default.
 
+### `disableChatValidation`
+
+When set to `true`, this feature allows players using third-party authentication (like Ely.by) to join and chat without needing the "No Chat Reports" mod installed.
+
+- **How it works**: It safely bypasses Mojang's strict chat signature validation that normally kicks these players with an "Invalid signature" error.
+- **Smart Compatibility**: If "No Chat Reports" *is* installed on the server, Alternative Authentication will automatically detect it and step aside, letting NCR handle the chat validation to prevent any conflicts or bugs.
+- **Note**: This option only prevents the profile key kick. It does not replace other security features of NCR (such as disabling chat reporting).
+
 ### `providers`
 
 The ordered list of authentication providers. Each entry supports the following fields:
@@ -88,11 +106,15 @@ The ordered list of authentication providers. Each entry supports the following 
 
 ### Q: Can't join the server, "Invalid signature for profile public key"
 
-A: Install [No Chat Reports](https://modrinth.com/mod/no-chat-reports) on your server. Installing it on the client is recommended but not required.
+A1:Install [No Chat Reports](https://modrinth.com/mod/no-chat-reports) on your server. Installing it on the client is recommended but not required.
+
+A2: Actually, you can use without NCR since version `1.5.3+26.4`, but it doesn't replicate or do the job of NCR.
 
 ### Q: Is Forge or NeoForge supported?
 
-A: NeoForge support is planned.
+~~A: NeoForge support is planned.~~
+
+A: Actually, Yes! There's a NeoForge version [here](https://github.com/benatkinson-dev/alternative-authentication-neoforge)
 
 ### Q: When will the mod be updated to the latest Minecraft version?
 
@@ -100,4 +122,6 @@ A: The mod targets the latest stable release and is updated as time allows. Snap
 
 ### Q: I found a bug, have a suggestion, or the mod isn't working correctly
 
-A: Feel free to [open an issue on GitHub](https://github.com/GGSkyOne/alternative-authentication/issues)!
+A1: Feel free to [open an issue on GitHub](https://github.com/GGSkyOne/alternative-authentication/issues)!
+
+A2: For versions 26.3 or 26.4, you can open an [issue here](https://github.com/Tarquitet/alternative-authentication/issues)
