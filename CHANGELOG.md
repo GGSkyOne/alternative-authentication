@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [1.5.4] - 2026-12-19
+
+- Updated to support Minecraft 26.4.X.
+- Bumped to 1.5.4.
+
+---
+
 ## [1.5.3] - 2026-12-14
 
 - Removed `Fabric-API` as dependecy (not using at all).

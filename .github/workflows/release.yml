@@ -6,7 +6,7 @@ on:
       - "v*"
 
 env:
-  MC_VERSIONS: "26.4"
+  MC_VERSIONS: "26.4.1"
   JAVA_VERSION: "25"
   PUBLISH_MODRINTH: "false"
 

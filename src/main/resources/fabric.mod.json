@@ -17,7 +17,7 @@
     },
     "mixins": ["alternative-auth.mixins.json"],
     "depends": {
-        "minecraft": [">=26.4"],
+        "minecraft": ["26.4.1"],
         "java": ">=25"
     }
 }
